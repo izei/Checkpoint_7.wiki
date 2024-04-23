@@ -2,11 +2,18 @@
 
 
 ### ¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?
-> Lo que diferencia a JavaScript de otro lenguaje es que se ejecuta en el navegador web del usuario, puede cambiar los tipos de datos fácilmente, se adapta a diferentes estilos de programación, maneja eventos y tareas en segundo plano, tiene muchas herramientas útiles y funciona en varios dispositivos y sistemas.
+1. **Lenguaje de programación del lado del cliente:** JavaScript es principalmente conocido como el lenguaje de programación del lado del cliente, lo que significa que se ejecuta en el navegador web del usuario. Esto permite la creación de aplicaciones web interactivas y dinámicas.
+2. **Interpretado y de tipado dinámico:** JavaScript es un lenguaje interpretado, lo que significa que el código se ejecuta directamente sin necesidad de compilación previa. Además, es de tipado dinámico, lo que permite la asignación de diferentes tipos de datos a las variables sin necesidad de declarar explícitamente su tipo.
+3. **Funciones de orden superior:** JavaScript admite funciones de orden superior, lo que significa que las funciones pueden ser pasadas como argumentos a otras funciones, retornadas por otras funciones y asignadas a variables. Esto permite un estilo de programación más flexible y funcional.
+4. **Prototipado en lugar de clases:** A diferencia de los lenguajes orientados a objetos tradicionales que utilizan clases para definir la estructura de los objetos, JavaScript utiliza prototipos. Esto permite la herencia de propiedades y métodos a través de la cadena de prototipos en lugar de a través de clases.
+5. **Dinámico y flexible:** JavaScript es un lenguaje muy flexible que permite la modificación de objetos y estructuras de datos en tiempo de ejecución. Esto hace que sea muy adecuado para tareas como la manipulación del DOM, la creación de interfaces de usuario interactivas y la construcción de aplicaciones web en tiempo real.
 
 ***
 
 ### ¿Cuáles son algunos tipos de datos JS?
+
+> Los tipos de datos en JavaScript se utilizan para almacenar y manipular diferentes tipos de valores en los programas. Cada tipo de dato tiene sus propias características y se utiliza para diferentes propósitos.
+
 > **Number:** Almacena valores numéricos, ya sean enteros o con decimales.
 
 `var edad = 30;`
@@ -40,6 +47,8 @@
 
 ### **¿Cuáles son las tres funciones de String en JS?**
 
+> Los strings en JavaScript se utilizan para almacenar y manipular texto. Son una secuencia de caracteres, que pueden incluir letras, números, símbolos y espacios en blanco. Los strings son muy útiles en la programación web.
+
 > **length():** Esta función te dice cuántos caracteres hay en una cadena.
 
 `var mensaje = "Hola";
@@ -66,6 +75,21 @@ var enMinusculas = texto.toLowerCase();`
 
 ![3](https://github.com/izei/Checkpoint_7/assets/52029375/961b6a8a-8705-4da2-88d9-acf163fcfb4d)
 
+**Toma de decisiones:**
+
+![Captura de pantalla 2024-04-23 134059](https://github.com/izei/Checkpoint_7/assets/52029375/bf526b6f-b4a7-437f-b821-e1f096be09d2)
+
+**Validación de datos:** 
+
+![Captura de pantalla 2024-04-23 134228](https://github.com/izei/Checkpoint_7/assets/52029375/008033a1-afe8-4881-bce8-56a8b4ce03a6)
+
+**Control de bucles:**
+
+![Captura de pantalla 2024-04-23 134328](https://github.com/izei/Checkpoint_7/assets/52029375/3a68bf9d-184c-4699-bd50-7ac110de2143)
+
+**Manejo de errores:**
+
+![Captura de pantalla 2024-04-23 134446](https://github.com/izei/Checkpoint_7/assets/52029375/c5e5188f-540f-46ef-9dba-8bba097364c6)
 
 ***
 
@@ -86,11 +110,15 @@ var enMinusculas = texto.toLowerCase();`
 
 **Ejemplos:**
 
-Declaración de función:
+**Declaración de función:**
+
+> Una declaración de función, también conocida como "function declaration", es cuando defines una función utilizando la palabra clave function seguida por un nombre de función y luego el cuerpo de la función. Una declaración de función se puede acceder y utilizar en cualquier parte del código, incluso antes de que se haya definido la función, debido al concepto de "hoisting" en JavaScript.
 
 ![1](https://github.com/izei/Checkpoint_7/assets/52029375/4be2bc3c-ca81-4a22-b413-6515e36c4144)
 
-Expresión de función:
+**Expresión de función:**
+
+> Una expresión de función, también conocida como "function expression", es cuando defines una función como parte de una expresión más grande, como una asignación a una variable o como un argumento de otra función. Las expresiones de función no son elevadas (hoisted), lo que significa que no se pueden acceder a ellas antes de que se haya definido en el código.
 
 ![2](https://github.com/izei/Checkpoint_7/assets/52029375/a6c301a8-1302-472c-8801-f5bd7756e6a7)
 
@@ -98,4 +126,24 @@ Expresión de función:
 
 ### **¿Qué es la palabra clave "this" en JS?**
 
->  Es una referencia dinámica que apunta al objeto en el contexto actual de ejecución. Su valor se determina en tiempo de ejecución y puede cambiar dependiendo de cómo se llama una función.
+> Es una referencia dinámica que apunta al objeto en el contexto actual de ejecución. Su valor se determina en tiempo de ejecución y puede cambiar dependiendo de cómo se llama una función.
+
+**Método de objeto:**
+
+> Cuando "this" se usa dentro de un método de un objeto, hace referencia al propio objeto al que pertenece el método.
+
+![Captura de pantalla 2024-04-23 135053](https://github.com/izei/Checkpoint_7/assets/52029375/97204a9a-d80f-479b-b39d-13496e97dec3)
+
+**Función regular:**
+
+> En una función regular que no es un método de objeto, "this" se refiere al objeto global en el navegador (window) o al objeto global en Node.js (global).
+
+![Captura de pantalla 2024-04-23 133306](https://github.com/izei/Checkpoint_7/assets/52029375/683a4baa-4f85-4e1d-94a3-5ae8e5bc58a7)
+
+**Evento de DOM:**
+
+> Cuando se usa "this" dentro de un evento de DOM, hace referencia al elemento que desencadenó el evento.
+
+![Captura de pantalla 2024-04-23 133410](https://github.com/izei/Checkpoint_7/assets/52029375/623ac388-8aee-4d6a-acb8-73169ec34127)
+
+
